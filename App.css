@@ -1,0 +1,87 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.btn {
+  background: black;
+  color: white;
+  box-shadow: 0 4px 8px 0 rgb(248, 176, 43);
+}
+
+.btn:hover {
+  transform: scale(1.2);
+}
+
+.textarea {
+  width: 300px;
+  height: 100px;
+  background: black;
+  color: goldenrod;
+  box-shadow: 0 4px 8px 0 rgb(248, 176, 43);
+}
+
+body {
+  background-image: URL('https://img.freepik.com/foto-gratis/fondo-bokeh-perfecto-canva_1361-4071.jpg?semt=ais_hybrid&w=740&q=80');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.timer {
+  font-size: xx-larger;
+  color: goldenrod;
+  text-shadow: 2px 2px 5px red;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.title {
+  text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+  font-family: 'Nabla', system-ui;
+}
+
+.comentarios {
+  color: goldenrod;
+  text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
+}
+.your-wishes {
+  font-family: 'Orbitron';
+  color: goldenrod;
+  text-shadow: 2px 0 black, 0 1px black, 1px 0 black, 0 1px black;
+}
